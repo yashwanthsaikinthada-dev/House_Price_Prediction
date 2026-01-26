@@ -39,7 +39,7 @@ This project focuses on predicting house prices using Machine Learning regressio
 
 • Model: Regression
 
-• Algorithms: Linear Regression (and others if applicable)
+• Algorithms: Linear Regression
 
 • Evaluation Metrics:
 
